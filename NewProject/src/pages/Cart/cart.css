@@ -1,0 +1,41 @@
+.cart{
+    margin-top: 100px;
+}
+.cartItem-title{
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr 1fr 1fr 0.5fr;
+    align-items: center;
+    color: coral;
+    font-size: max(1vw,13px);
+
+}
+.cartItem-items{
+    margin: 10px 0px;
+    color:black
+}
+.cartItem-items img{
+    width: 50px;
+    height: 50px;
+}
+.cart hr{
+    background-color: rgb(249, 175, 148);
+    height: 1px;
+    border: none;
+}
+.cartItem-items .cross{
+    cursor: pointer;
+}
+.cart button{
+    color: white;
+    background-color: coral;
+    border: none;
+    width: max(20vw,300px);
+    padding: 12px 0px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+
+}

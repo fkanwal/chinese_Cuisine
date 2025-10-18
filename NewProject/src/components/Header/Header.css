@@ -1,0 +1,84 @@
+/* ✅ Add this at the very TOP of your CSS file */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+.Header {
+    height: 34vw;
+    margin: 30px auto;
+    background: url('/backG.jpg');
+    background-size: contain;
+    position: relative;
+}
+
+.Header_content {
+    display: flex;
+    position: absolute;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5vw;
+    max-width: 50%;
+    bottom: 20%;
+    left: 10%;
+}
+
+.Header_content h2 {
+    font-weight: 500;
+    color: black;
+    font-size: max(4.5vw, 22px);
+    font-family: 'Dancing Script', cursive; /* ✅ Apply the imported font here */
+}
+
+.Header_content p {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1vw;
+}
+
+.Header_content button {
+    background-color: white;
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+    padding: 1vw 2.3vw;
+    border: none;
+    border-radius: 50px;
+    font-size: max(1vw, 13px);
+}
+@media(max-width:1050px){
+    .Header_content{
+        max-width: 80%;
+        bottom: 15%;
+       
+    }
+     .Header_content p {
+        font-size: 1.6vw;
+    }
+
+    .Header_content button {
+        padding: 1.5vw 3vw;
+        font-size: 1.2vw;
+    }
+}
+@media(max-width:750px){
+    .Header{
+        max-width: auto;
+        padding-bottom: 20px;
+    }
+    .Header_content{
+        /* position: static; */
+        max-width: 90%;
+        margin: 0 auto;
+        align-items: center;
+        text-align: center;
+        padding-top: 20px;
+    }
+    .Header_content h2{
+        font-size: 6vw;
+        
+    }
+    .Header_content p{
+        display: none;
+    }
+    .Header_content button{
+        padding: 2vw 5vw;
+        font-size: 4vw;
+    }
+
+}

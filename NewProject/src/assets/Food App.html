@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://localhost:5173/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
+injectIntoGlobalHook(window);
+window.$RefreshReg$ = () => {};
+window.$RefreshSig$ = () => (type) => type;</script>
+
+    <script type="module" src="./Food App_files/client"></script>
+
+    
+    <link rel="icon" type="image/svg+xml" href="http://localhost:5173/vite.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food App</title>
+  <style type="text/css" data-vite-dev-id="C:/Users/PMLS/OneDrive/Desktop/New/NewProject/src/index.css">@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+*{
+  padding:0;
+  margin: 0;
+  box-sizing: border-box;
+ font-family: 'Dancing Script', cursive;
+}
+
+body{
+  min-height: 100vh;
+  background-color: antiquewhite;
+}
+
+a{
+  text-decoration: none;
+  color:inherit
+}
+
+.app{
+  margin: auto;
+  width: 80%;
+}</style><style type="text/css" data-vite-dev-id="C:/Users/PMLS/OneDrive/Desktop/New/NewProject/src/components/Navbar/Navbar.css">
+.NavBar{
+    padding: 20px 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.NavBar .Logo{
+    padding: 0;
+    width: 100px;
+
+}
+.navbar-menu{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    color: rgb(61, 2, 2);
+    font-size: medium;
+    
+}
+.navBar_right {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  /* No width or height here */
+}
+
+.navBar_right img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.navBar_seach,
+.navBar_cart,
+.navBar_notification {
+  position: relative;
+}
+.search-input {
+  margin-left: 10px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: 1px solid gray;
+  outline: none;
+  transition: all 0.3s ease-in-out;
+  width: 150px;
+}
+.NavBar button{
+background: coral;
+color: black;
+font-size: 16px;
+border: none;
+padding: 10px 30px;
+border-radius: 50px;
+transition: 0.3s;
+cursor: pointer;
+}
+
+.NavBar button:hover{
+    background-color: bisque;
+}
+.NavBar .active {
+    padding-bottom: 2px;
+    border-bottom: 2px solid #49557e;
+  /* color: coral;
+  font-weight: bold;
+  border-bottom: 2px solid coral; */
+}
+</style><style type="text/css" data-vite-dev-id="C:/Users/PMLS/OneDrive/Desktop/New/NewProject/src/pages/Home/home.css"></style><style type="text/css" data-vite-dev-id="C:/Users/PMLS/OneDrive/Desktop/New/NewProject/src/components/Header/Header.css">.Header{
+    height: 34vw;
+    margin: 30px auto;
+    background: url('/backG.jpg');
+    background-size: contain;
+    position: relative;
+    
+}
+.Header_content{
+    display: flex;
+    position: absolute;
+    flex-direction: column;
+    align-items: start;
+    gap: 1.5vw;
+    max-width: 50%;
+    bottom: 20%;
+    left: 10%;
+}
+.Header_content h2{
+    font-weight: 500;
+    color:black;
+    font-size: max(4.5vw ,22px);
+}
+.Header_content p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1vw;
+}
+.Header_content button{
+    background-color: white;
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+    padding: 1vw 2.3vw;
+    border: none;
+    border-radius: 50px;
+    font-size: max(1vw,13px);
+    
+}</style><style type="text/css" data-vite-dev-id="C:/Users/PMLS/OneDrive/Desktop/New/NewProject/src/components/ExploreMenu/Explore.css">.Explore-Menu{
+    display: flex;
+   flex-direction: column;
+    gap: 20px;
+}
+.Explore-Menu h1{
+    background-color: white;
+    font-weight: 500;
+    font-family: 'Times New Roman', Times, serif;
+    padding-left: 20px;
+}
+.Explore_Menu_list{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    min-width: 200px; /
+}
+.list-item{
+   display: flex;
+    flex-direction: column;   /* <-- force row layout */
+    gap: 20px;
+    align-items: center;
+    overflow-x: auto;      /* enables horizontal scroll if not enough space */
+    margin: 30px 0px;
+    text-align: center;
+}
+.list-item .Circle-img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+}</style><style type="text/css" data-vite-dev-id="C:/Users/PMLS/OneDrive/Desktop/New/NewProject/src/pages/Cart/cart.css"></style></head>
+  <body>
+    <div id="root"><div class="app"><div class="NavBar"><img alt=" " class="Logo" src="./Food App_files/logo.ico"><ul class="navbar-menu"><li class=" "> Home </li><li class=" ">About </li><li class=" ">Menu </li><li class="active"> Contact</li></ul><div class="navBar_right"><img alt="search" src="./Food App_files/search.png" style="cursor: pointer;"><input placeholder="Search..." class="search-input" type="text"><div class="navBar_search"><img alt="cart" src="./Food App_files/shopping-cart.png"></div><div class="navBar_cart"><img alt="notification" src="./Food App_files/active.png"></div><button>Sign in</button></div></div><div><div class="Header"><div class="Header_content"><h2>Craving something delicious and authentic?</h2><p>"Every bite is an adventure in flavor. Taste the best Chinese food in there!"</p><p>"Experience the magic of Chinese cuisine, made fresh daily."</p><button>View Menu</button></div></div><div class="Explore-Menu" id="Explore-menu"><h1>Explore Our Menu</h1><div class="Explore_Menu_list"><div class="list-item"><img alt="" class="Circle-img" src="./Food App_files/b2.jpg"><p>Burger</p></div><div class="list-item"><img alt="" class="Circle-img" src="./Food App_files/pasta1.jpg"><p>Pasta</p></div><div class="list-item"><img alt="" class="Circle-img" src="./Food App_files/p5.jpg"><p>Pizza</p></div><div class="list-item"><img alt="" class="Circle-img" src="./Food App_files/pasta2.jpg"><p>other</p></div><div class="list-item"><img alt="" class="Circle-img" src="./Food App_files/buu.jpg"><p>Spicy</p></div></div></div></div></div></div>
+    <script type="module" src="./Food App_files/main.jsx"></script>
+  
+
+</body></html>

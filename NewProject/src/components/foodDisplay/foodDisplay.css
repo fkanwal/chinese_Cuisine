@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+.foodDisplay{
+    margin-top: 30px;
+}
+.foodDisplay h2{
+    font-size: max(2vw,24px);
+    font-weight: 600;
+    font-family: 'Dancing Script', cursive; 
+}
+.food_list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}

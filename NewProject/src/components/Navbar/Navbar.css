@@ -1,0 +1,116 @@
+
+.NavBar{
+    padding: 20px 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.NavBar .Logo{
+    padding: 0;
+    width: 100px;
+
+}
+.navbar-menu{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    color: rgb(61, 2, 2);
+    font-size: medium;
+    
+}
+.navBar_right {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  /* No width or height here */
+}
+
+.navBar_right img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.navBar_seach,
+.navBar_cart,
+.navBar_notification {
+  position: relative;
+}
+.search-input {
+  margin-left: 10px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: 1px solid gray;
+  outline: none;
+  transition: all 0.3s ease-in-out;
+  width: 150px;
+}
+.NavBar button{
+background: coral;
+color: black;
+font-size: 16px;
+border: none;
+padding: 10px 30px;
+border-radius: 50px;
+transition: 0.3s;
+cursor: pointer;
+}
+
+.NavBar button:hover{
+    background-color: bisque;
+    cursor: pointer;
+}
+.NavBar .active {
+    padding-bottom: 2px;
+    border-bottom: 2px solid #49557e;
+   color: coral;
+  font-weight: bold;
+  border-bottom: 2px solid coral; 
+ cursor: pointer;
+}
+@media (max-width:1050px){
+  .NavBar .logo{
+    width: 140px;
+  }
+  .navbar-menu{
+    gap: 20px;
+    font-size: 17px;
+  }
+  .navBar_right{
+    gap: 30px;
+  }
+  .navBar_right img{
+    width: 22px;
+  }
+  .navBar_right button{
+    padding: 8px 25px;
+  }
+}
+@media (max-width:900px){
+  .NavBar .logo{
+    width: 120px;
+  }
+  .navbar-menu{
+    gap: 15px;
+    font-size: 16px;
+  }
+  .navBar_right{
+    gap: 20px;
+  }
+  .navBar_right img{
+    width: 20px;
+  }
+  .navBar_right button{
+    padding: 7px 20px;
+    font-size: 15px;
+  }
+}
+@media (max-width:750px){
+  
+  .navbar-menu{
+    display: none;
+   
+  }
+  }
+

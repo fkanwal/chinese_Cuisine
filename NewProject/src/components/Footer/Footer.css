@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+.Footer{
+    color: white;
+    background-color: rgb(71, 70, 70);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 8vw;
+    padding-top: 80px;
+    margin-top: 100px;
+    
+}
+.Footer-content{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 80px;
+    
+}
+.Footer-left .Logo-img{
+    height: 70px;
+    width: 70px;
+}
+.logo-row {
+  display: flex;
+  align-items: center; /* aligns vertically */
+  gap: 20px;
+  font-family: 'Dancing Script', cursive;  /* space between image and text */
+}
+.Footer-left p{
+    font-family: 'Times New Roman', Times, serif;
+}
+.social-media-icon {
+  display: flex;
+  flex-direction: row;
+  gap: 20px; /* space between icons */
+  margin-top: 10px;
+}
+
+
+.social-media-icon img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  cursor: pointer; /* optional: shows pointer on hover */
+}
+.Footer-left , .Footer-right, .Footer-center{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+    cursor: pointer;
+}
+.Footer-left li , .Footer-right li, .Footer-center li{
+    list-style: none;
+    margin-bottom: 1px;
+}
+.Footer-right h2, .Footer-center h2{
+    color: white;
+}
+.Footer hr {
+    width: 100%;
+    height: 1px;
+    margin: 20px auto;         /* replaces padding */
+    border: none;
+    background-color: gray;   /* or #ccc if you prefer light gray */
+}
+@media(max-width:1050px){
+    .Footer-content{
+        display: flex;
+        flex-direction: column;
+        gap:35px;
+    }
+    .Footer-copyright{
+        text-align: center;
+    }
+}
+/* @media(max-width:900px){
+    .Footer-content{
+        display: flex;
+        flex-direction: column;
+        gap:25px;
+    }
+    .Footer-copyright{
+        text-align: center;
+    }
+}
+@media(max-width:750px){
+    .Footer-content{
+        display: flex;
+        flex-direction: column;
+        gap:25px;
+    }
+    .Footer-copyright{
+        text-align: center;
+    }
+} */
