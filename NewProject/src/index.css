@@ -10,9 +10,10 @@ body{
   min-height: 100vh;
   background-color: antiquewhite;
 }
+
 a{
   text-decoration: none;
-  color:inherit
+  color:inherit;
 }
 .app{
   margin: auto;
